@@ -32,15 +32,15 @@
 
 * Physical Layer：如何將原始資料在link上傳輸
 
-  同軸電纜Coaxial cable
+  Coaxial cable同軸電纜
 
-  雙絞線Twisted pair cable
+  Twisted pair cable雙絞線
 
-  光纖Optical Fiber
+  Optical Fiber光纖
 
-  無線空間Air space
+  Air space無線空間
 
-  電力線Power line
+  Power line電力線
 
 * Data Link Layer：如何將frame傳給直接相連的主機或設備
 
@@ -60,6 +60,6 @@
 
 * Transport Layer：提供不同主機processes之間的資料傳送
 
-  TCP、UDP
+  Transmission Control Protocol (TCP)、User Datagram Protocol (UDP)
 
 * Session Layer跟Presentation Layer通常會整合到Application Layer一起講，因為前兩者工作量並不太大。
