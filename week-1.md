@@ -65,3 +65,9 @@
 * Session Layer跟Presentation Layer通常會整合到Application Layer一起講，因為前兩者工作量並不太大。
 
 * Bandwidth (頻寬)：Number of bits per second
+
+* Latency = Propagation time + transmission time + queuing time
+
+  Propagation time = distance/speed of light (短資料的傳輸較重視)
+
+  Transmission time = size/bandwidth (長資料的傳輸較重視)
