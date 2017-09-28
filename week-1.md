@@ -36,7 +36,17 @@
 
 * Data Link Layer：如何將frame傳給直接相連的主機或設備
 
+  IEEE 802.11無線區域網路使用的 MAC 協議是 CSMA/CA、IEEE 802.3乙太網路使用的 MAC 協議是 CSMA/CD。
+
 * Network Layer：如何將封包透過Internet送給目的地主機
+
+  路由協定：
+
+  Router Information Protocol (RIP) 路由資訊協議
+  
+  Open Shortest Path First (OSPF) protocol 開放最短路徑優先協議
+  
+  Boarder Gateway Protocol (BGP) 邊界閘道協議
 
 * Transport Layer：提供不同主機processes之間的資料傳送
 
