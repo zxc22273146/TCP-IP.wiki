@@ -63,3 +63,5 @@
   Transmission Control Protocol (TCP)、User Datagram Protocol (UDP)
 
 * Session Layer跟Presentation Layer通常會整合到Application Layer一起講，因為前兩者工作量並不太大。
+
+* Bandwidth (頻寬)：Number of bits per second
