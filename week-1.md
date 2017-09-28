@@ -32,11 +32,21 @@
 
 * Physical Layer：如何將原始資料在link上傳輸
 
-  同軸電纜Coaxial cable、雙絞線Twisted pair cable、光纖Optical Fiber、無線空間Air space、電力線Power line。
+  同軸電纜Coaxial cable
+
+  雙絞線Twisted pair cable
+
+  光纖Optical Fiber
+
+  無線空間Air space
+
+  電力線Power line
 
 * Data Link Layer：如何將frame傳給直接相連的主機或設備
 
-  IEEE 802.11無線區域網路使用的 MAC 協議是 CSMA/CA、IEEE 802.3乙太網路使用的 MAC 協議是 CSMA/CD。
+  IEEE 802.3乙太網路使用的 MAC 協議是 CSMA/CD
+
+  IEEE 802.11無線區域網路使用的 MAC 協議是 CSMA/CA
 
 * Network Layer：如何將封包透過Internet送給目的地主機
 
