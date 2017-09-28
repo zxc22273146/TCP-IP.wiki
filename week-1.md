@@ -66,8 +66,8 @@
 
 * Bandwidth (頻寬)：Number of bits per second
 
-* Latency = Propagation time + transmission time + queuing time
+* Latency (網路延遲) = Propagation time + transmission time + queuing time
 
-  Propagation time = distance/speed of light (短資料的傳輸較重視)
+  Propagation time (傳播時間) = distance/speed of light (短資料的傳輸較重視)
 
-  Transmission time = size/bandwidth (長資料的傳輸較重視)
+  Transmission time (傳輸時間) = size/bandwidth (長資料的傳輸較重視)
