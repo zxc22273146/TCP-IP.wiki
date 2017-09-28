@@ -32,10 +32,12 @@
 
 * Physical Layer：如何將原始資料在link上傳輸
 
-  Data Link Layer：如何將frame傳給直接相連的主機或設備
+  同軸電纜Coaxial cable、雙絞線Twisted pair cable、光纖Optical Fiber、無線空間Air space、電力線Power line。
 
-  Network Layer：如何將封包透過Internet送給目的地主機
+* Data Link Layer：如何將frame傳給直接相連的主機或設備
 
-  Transport Layer：提供不同主機processes之間的資料傳送
+* Network Layer：如何將封包透過Internet送給目的地主機
 
-  Session Layer跟Presentation Layer通常會整合到Application Layer一起講，因為前兩者工作量並不太大。
+* Transport Layer：提供不同主機processes之間的資料傳送
+
+* Session Layer跟Presentation Layer通常會整合到Application Layer一起講，因為前兩者工作量並不太大。
