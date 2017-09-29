@@ -1,6 +1,18 @@
 * collision：(訊號)衝撞
 
-* 有傳送 ACK 的機制代表這個連線是 reliable 的
+* 乙太網路在傳送訊框之前，傳送端和接收端之間不用先建立連線。
+
+* 有傳送 ACK 的機制代表 reliable 的連線
+
+* transceiver：收發器
+
+* terminator：終端器
+
+* MAC：media access control
+
+* 兩個電腦間最多只能有4個 repeater，所以 10Base5 Ethernet 最長為 2500 公尺。
+
+* Manchester encoding：在每一個位元的中間會有電位變化，也用來讓傳送端節點和接受端節點的 clocks 可以同步。
 
 * hub、repeater 第一層
 
