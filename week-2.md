@@ -20,7 +20,7 @@
 
 * router 第三層
 
-* 每一個 switch 的 port 就等於一張網路卡
+* 每一個 switch 的 port 相當於一張網路卡
 
 * switch 處理封包的速度是 wirespeed
 
