@@ -71,3 +71,5 @@
   Propagation time (傳播時間) = distance/speed of light (短資料的傳輸較重視)
 
   Transmission time (傳輸時間) = size/bandwidth (長資料的傳輸較重視)
+
+* jitter：variance in latency
