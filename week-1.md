@@ -73,3 +73,5 @@
   Transmission time (傳輸時間) = size/bandwidth (長資料的傳輸較重視)
 
 * jitter：variance in latency
+
+* 在停下來等對方回應之前應該要傳送 delay 乘以 bandwidth 的資料量，對 throughput 最好。
