@@ -12,4 +12,5 @@
 
 * switch 處理封包的速度是 wirespeed
 
-* 封包最短長度為 64bytes，因為封包在纜線上來回跑 2500 公尺(Ethernet的最長距離)的時間為 51.2 microseconds，時間乘以網速 10Mbps 等於512bits 的資料量，也就是 64bytes。
+* 封包最短長度為 64bytes，因為封包在纜線上來回跑 2500 公尺(Ethernet的最長距離)的時間為 51.2 microseconds，時間乘以網速 10Mbps 等於
+ 512bits 的資料量，也就是 64bytes。
