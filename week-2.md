@@ -24,7 +24,13 @@
 
 * 用Hub接起來的網路最多同時只能有一台送資料，否則會碰撞，因為他是廣播訊號。
 
-* switch 處理封包的速度是 wirespeed
+* switch 處理封包的速度是 wirespeed，因為所有工作站可同時傳送資料。
+
+* 網卡共 48 個位元，前 24 個位元是公司的 prefix。
+
+* unicast：單播、multicast：群播、broadcast：廣播。
+
+* Preamable是一個 101010...10 的序列，為了讓傳送端及接收端之間可以達到同步。
 
 * 封包最短長度為 64bytes，因為封包在纜線上來回跑 2500 公尺(Ethernet的最長距離)的時間為 51.2 microseconds，時間乘以網速 10Mbps 等於
  512bits 的資料量，也就是 64bytes。
