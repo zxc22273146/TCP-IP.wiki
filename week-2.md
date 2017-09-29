@@ -1,11 +1,15 @@
-* hub、repeater第一層
+* collision：(訊號)衝撞
 
-* switch、bridge第二層
+* 有傳送 ACK 的機制代表這個連線是 reliable 的
 
-* router第三層
+* hub、repeater 第一層
 
-* 每一個switch的port就等於一張網路卡
+* switch、bridge 第二層
 
-* switch處理封包的速度是wirespeed
+* router 第三層
 
-* 封包最短長度為64bytes，因為封包在纜線上來回跑2500公尺(Ethernet的最長距離)的時間為51.2microseconds，時間乘以網速10Mbps等於512bits的資料量，也就是64bytes。
+* 每一個 switch 的 port 就等於一張網路卡
+
+* switch 處理封包的速度是 wirespeed
+
+* 封包最短長度為 64bytes，因為封包在纜線上來回跑 2500 公尺(Ethernet的最長距離)的時間為 51.2 microseconds，時間乘以網速 10Mbps 等於512bits 的資料量，也就是 64bytes。
