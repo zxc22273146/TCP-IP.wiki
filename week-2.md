@@ -30,7 +30,7 @@
 
 * unicast：單播、multicast：群播、broadcast：廣播。
 
-* Preamable是一個 101010...10 的序列，為了讓傳送端及接收端之間可以達到同步。
+* Preamble是一個 101010...10 的序列，為了讓傳送端及接收端之間可以達到同步。
 
 * 封包最短長度為 64bytes，因為封包在纜線上來回跑 2500 公尺(Ethernet的最長距離)的時間為 51.2 microseconds，時間乘以網速 10Mbps 等於
  512bits 的資料量，也就是 64bytes。
