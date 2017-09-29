@@ -2,7 +2,7 @@
 
 * 乙太網路在傳送訊框之前，傳送端和接收端之間不用先建立連線。
 
-* 有傳送 ACK 的機制代表 reliable 的連線
+* 有傳送 ACK 的機制代表 reliable 的網路
 
 * transceiver：收發器
 
@@ -20,7 +20,9 @@
 
 * router 第三層
 
-* 每一個 switch 的 port 相當於一張網路卡
+* switch 的每一個 port 相當於一張網路卡
+
+* 用Hub接起來的網路最多同時只能有一台送資料，否則會碰撞，因為他是廣播訊號。
 
 * switch 處理封包的速度是 wirespeed
 
