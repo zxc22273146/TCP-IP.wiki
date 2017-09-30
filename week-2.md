@@ -50,7 +50,6 @@
 
   會在偵測到封包發生衝撞後發出 32-bit 的 jamming sequence
 
-* 封包最短長度為 64bytes，因為封包在 2500 公尺(Ethernet的最長距離)的纜線上來回跑的時間為 51.2 microseconds，時間乘以網速 10Mbps 等
- 於512bits 的資料量，也就是 64bytes。
+* 封包最短長度為 64bytes，因為封包在 2500 公尺(Ethernet的最長距離)的纜線上來回跑的時間為 51.2 microseconds，時間乘以網速 10Mbps 等於512bits 的資料量，也就是 64bytes。
 
 * 長度小於64位元組的訊框會被當作被碰撞過的訊框，且被直接捨棄。
