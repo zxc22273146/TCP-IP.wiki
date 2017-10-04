@@ -93,3 +93,5 @@
 * When the PCF Station is Transmitter or Recipient
 
   Stations shall repond to the CF-Poll immediately
+
+* Three Priority levels：SIFS<PIFS<DIFS
