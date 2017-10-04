@@ -32,4 +32,56 @@
 
 * Passive Scanning(被動掃描)
 
-  由 AP 週期性地(periodically)發送 Beacon frame(內容帶有 transmission rate)，節點可以透過傳送連結要求(association request frame)，來切換 AP。
+  由 AP 週期性地(periodically)發送 Beacon frame(內容帶有 transmission rate)，節點可以透過傳送連結要求訊框(association request frame)，來切換 AP。
+
+* IEEE 802.11 的訊框中最多可以有 4 個 MAC 位址，主要是假如需要經過分散式系統的話，會再經過額外的基地台。
+
+* IEEE 802.11 MAC Architecture
+
+  Distributed Coordination Function(DCF)：競爭式服務(非同步傳輸)
+
+  CSMA/CA、Shall be implemented in all stations and APs、Ad hoc、Infrastructured
+
+  Point Coordination Function(PCF)：免競爭式服務(具時限傳輸)
+
+  Shall be implemented on top of the DCF、point coordinator(polling master)
+
+* IFS：Inter Frame Space
+
+* 等待傳輸的時間 PCF<DCF，因為 PIFS(Point IFS)<DIFS(Distributed IFS)。
+
+* PIFS 只有在 PCF 免競爭週期內傳送訊框時才使用
+
+  PCF 在偵測到傳輸媒介閒置了 PIFS 的時間後，才被允許傳輸
+
+* DIFS 為 DCF 在傳送非同步訊框時使用
+
+  (重要!)工作站只有在偵測到傳輸媒介持續空閒了 DIFS(或以上)的時間，且工作站不處於後退階段(backoff period)時，才被允許傳輸。
+
+* DCF 跟 PCF 在無干擾的情況下是共存(coexist)的
+
+* Superframe(超級訊框)：A contention-free burst occurs at the beginning,followed by a contention period.
+
+* 超級訊框本身的大小，以及其中免競爭、競爭流量的長度都是不固定的。
+
+* 送一個封包出去一定要收到一個 ACK(Acknowledgment)，否則就重送。
+
+* RTS Threshold：如果封包很短便不需要使用 RTS/CTS
+
+* ACK frame shall be returned immediately
+
+  需要回 ACK 的：data、poll、request、response
+
+* SIFS(short inter frame space)：收到訊框和傳送 ACK 訊框之間的間隔
+
+  使用在傳送 ACK 訊框
+
+  使用在傳送 CTS 訊框
+
+  使用在工作站對輪詢做回應時
+
+* CSMA/CA
+
+  一個工作站偵測到傳輸媒介閒置的時間大於或等於 DIFS 之後，就可以傳送訊框
+
+  假設傳輸介質是忙碌且有工作站想要傳輸訊框，工作站持續偵測到傳輸媒介閒置了 DIFS 時間以後，會再啟動隨機退後時間演算法來延後傳送時間。
