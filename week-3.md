@@ -10,9 +10,9 @@
 
 * 802.11n 使用 MIMO 技術
 
-* hidden node problem：雙方聽不到對方的訊號，而又同時傳送給相同的對象，便造成碰撞。
+* hidden node problem：雙方雖然聽不到對方的訊號，但同時傳送給相同的對象會造成碰撞。
 
-* exposed node problem：雙方聽得到對方的訊號，但同時可傳送給不同的對象。
+* exposed node problem：雙方雖然聽得到對方的訊號，但同時可傳送給不同的對象。
 
 * CSMA/CA(Collision Avoidance)
 
@@ -84,4 +84,12 @@
 
   一個工作站偵測到傳輸媒介閒置的時間大於或等於 DIFS 之後，就可以傳送訊框
 
-  假設傳輸介質是忙碌且有工作站想要傳輸訊框，工作站持續偵測到傳輸媒介閒置了 DIFS 時間以後，會再啟動隨機退後時間演算法來延後傳送時間。
+  假設傳輸介質是忙碌且有工作站想要傳輸訊框，工作站持續偵測到傳輸媒介閒置了 DIFS 時間以後，會再啟動隨機退後時間(ramdom back-off time)演算法來延後傳送時間。
+
+* Network Allocation Vector(NAV)：配置一個等待時間
+
+* 如果傳好幾個 fragment，那每一個 fragment 必須收到相對應的 ACK。
+
+* When the PCF Station is Transmitter or Recipient
+
+  Stations shall repond to the CF-Poll immediately
