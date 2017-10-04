@@ -30,7 +30,7 @@
 
 * unicast：單播；multicast：群播；broadcast：廣播。
 
-* Preamble 是一個 101010...10 的序列，為了讓傳送端及接收端之間可以達到同步。
+* Preamble 是一個 101010...10(7bytes)的序列，為了讓傳送端及接收端之間可以達到同步。
 
 * CSMA (Carrier Sense Multiple Access)
 
