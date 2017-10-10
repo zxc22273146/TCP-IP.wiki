@@ -9,3 +9,5 @@
 * Why Bridged LANs(BLAN)?
 
   reliability、performance、security、geography
+
+* bridge收到一個封包後會先看這個位址有沒有學習過，沒有的話就廣播至所有port(除了送來的port)，有的話就看目標port和接收的port是否是同一個，是的話就過濾(表示SA與DA在同一個網路)，不是的話就可以送出。
