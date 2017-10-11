@@ -21,3 +21,17 @@
   根據擴張樹的結構，任兩個橋接器之間只會有一個傳輸路徑。
 
 * ID擁有最小識別碼的橋接器將會成為擴張樹中的根橋接器(root bridge)
+
+  ID長度為8個Bytes，前2個可更改，後6個為MAC address。
+
+* 建立一個橋接網路上擴張樹的順序為
+
+  尋找橋接網路中的根橋接器、尋找橋接器根埠(root port)、尋找區域網路的代理橋接器(designated bridge)。
+
+* 在擴張樹完全確定建立前，一個埠的狀態可能會在blocking、listening、learning、forwarding的四個狀態間做轉換。
+
+  一個在forwarding狀態的埠將會是根埠或指定埠
+
+  一個處於learning狀態的埠可以學習一個接收訊框的來源MAC位址，但無法轉送訊框。
+
+  一個處於forwarding狀態的埠可以過濾或轉送收到的訊框
