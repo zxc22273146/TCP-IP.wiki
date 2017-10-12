@@ -35,3 +35,5 @@
   一個處於learning狀態的埠可以學習一個接收訊框的來源MAC位址，但無法轉送訊框。
 
   一個處於forwarding狀態的埠可以過濾或轉送收到的訊框
+
+* bridge protocol data unit(BPDU):橋接器交換資料所用的封包格式，其中有Root Bridge ID、RPC(root path cost)、Bridge ID、Root Port ID。
