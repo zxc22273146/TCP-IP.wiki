@@ -36,7 +36,7 @@
 
   一個處於forwarding狀態的埠可以過濾或轉送收到的訊框
 
-* bridge protocol data unit(BPDU):橋接器交換資料所用的封包格式，其中有Root Bridge ID、RPC(root path cost)、Bridge ID、Root Port ID。
+* bridge protocol data unit(BPDU)：橋接器交換資料所用的封包格式，其中有Root Bridge ID、RPC(root path cost)、Bridge ID、Root Port ID。
 
 * 假設一個橋接器的某一個port收到一個BPDU且其根橋接器辨識碼比自己還小，則此port會被選為R port。
 
