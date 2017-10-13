@@ -10,7 +10,7 @@
 
   Priorities
 
-  用來解決 FDM 與 TDM 的沒效率
+  用來解決FDM與TDM的沒效率
 
   若阻塞會先將封包存至queue或buffer，持續阻塞就丟封包。
 
@@ -44,9 +44,9 @@
 
 * Data Link Layer：如何將frame傳給直接相連的主機或設備
 
-  IEEE 802.3 乙太網路使用的MAC協議是CSMA/CD
+  IEEE 802.3乙太網路使用的MAC協議是CSMA/CD
 
-  IEEE 802.11 無線區域網路使用的MAC協議是CSMA/CA
+  IEEE 802.11無線區域網路使用的MAC協議是CSMA/CA
 
 * Network Layer：如何將封包透過Internet送給目的地主機
 
@@ -54,7 +54,7 @@
 
   Router Information Protocol(RIP) 路由資訊協議
   
-  Open Shortest Path First(OSPF)protocol 開放最短路徑優先協議
+  Open Shortest Path First(OSPF) protocol 開放最短路徑優先協議
   
   Boarder Gateway Protocol(BGP) 邊界閘道協議
 
