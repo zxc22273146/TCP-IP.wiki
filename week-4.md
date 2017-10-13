@@ -51,3 +51,7 @@
   任何bridge只要發現他的port有變化，表示spanning tree將要改變，便會送出TCN(topology change notification)給root，且此傳送為可靠的。
 
   R port跟blocking port會定期收到hello BPDUs，D port則不會。
+
+  假設某一個port處於blocking狀態，且hello BPDU逾時，則此port會被選為新的D port，BPDU會由R port轉送到此port。
+
+  假設某一個R port的hello BPDU逾時，則此橋接器將會視自己為新的根橋接器並且開始進行建立擴張樹，其所有port將會成為D port，且一個根橋接器識別碼為自己、根路徑費用為0的BPDU將會被轉送到其所有port。
