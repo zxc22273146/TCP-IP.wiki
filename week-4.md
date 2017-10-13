@@ -38,6 +38,6 @@
 
 * bridge protocol data unit(BPDU):橋接器交換資料所用的封包格式，其中有Root Bridge ID、RPC(root path cost)、Bridge ID、Root Port ID。
 
-* 假設橋接器的某一個port收到一個BPDU且其根橋接器辨識碼比自己還小，則此port會被選為R port。
+* 假設一個橋接器的某一個port收到一個BPDU且其根橋接器辨識碼比自己還小，則此port會被選為R port。
 
-  承上，假設此port收到的BPDU其根橋接器辨識碼與自己相同，但此port的傳輸費用+BPDU的根路徑費用<橋接器的根路徑費用，則此port會被選為R port。
+  承上，假設此port收到的BPDU其根橋接器辨識碼與自己相同，但此port的傳輸費用+BPDU的根路徑費用<橋接器本身的根路徑費用，則此port會被選為R port。
