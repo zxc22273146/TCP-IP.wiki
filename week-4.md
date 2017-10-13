@@ -43,3 +43,11 @@
   承上，假設此port收到的BPDU其根橋接器辨識碼與自己相同，但此port的傳輸費用+BPDU的根路徑費用<橋接器本身的根路徑費用，則此port會被選為R port。
 
   承上，假設此port收到的BPDU其根橋接器辨識碼比自己還大，則此BPDU會被轉送到剛剛接收的port並丟棄。
+
+* 維護擴張樹：
+
+  root會週期性地送出configuration BPDU沿著spanning tree到各個地方。
+
+  任何bridge只要發現他的port有變化，表示spanning tree將要改變，便會送出TCN(topology change notification)給root，且此傳送為可靠的。
+
+  R port跟blocking port會定期收到hello BPDUs，D port則不會。
