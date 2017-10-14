@@ -26,7 +26,7 @@
 
 * 建立一個橋接網路上擴張樹的順序為
 
-  尋找橋接網路中的根橋接器、尋找橋接器根埠(root port)、尋找區域網路的代理橋接器(designated bridge)。
+  尋找橋接網路中的根橋接器、尋找橋接器根埠(root port)、尋找區域網路的代理橋接埠(designated port)。
 
 * 在擴張樹完全確定建立前，一個埠的狀態可能會在blocking、listening、learning、forwarding的四個狀態間做轉換。
 
