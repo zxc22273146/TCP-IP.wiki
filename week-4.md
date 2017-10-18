@@ -8,7 +8,7 @@
 
   frame forwarding、filtering、address learning、resolving possible loops
 
-* Why Bridged LANs(BLAN)?
+* Why Bridged LANs(BLAN)？
 
   reliability、performance、security、geography
 
