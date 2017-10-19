@@ -13,3 +13,13 @@
   與bridge、switch、station都相容(compatibility)
 
   隨插即用(plug-and-play)
+
+* VLAN種類
+
+  port-based VLAN(IEEE 802.1Q使用此種)
+
+  MAC-based VLAN
+
+  IP-subnet based VLAN
+
+  Layer-3 protocol based VLAN
