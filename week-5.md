@@ -57,3 +57,5 @@
 * Trunk Link上的設備都要認識VLAN，傳輸的frame都帶有標籤。
 
 * Hybrid Link上傳輸的frame可以有標籤或不要有標籤，但貼標籤或不貼標籤必須屬於不同VLAN，也就是在同一個VLAN中必須以相同方式傳輸。
+
+* Spanning Tree的用意在於消除迴圈(Loops)
