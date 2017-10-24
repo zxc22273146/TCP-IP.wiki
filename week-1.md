@@ -1,3 +1,5 @@
+### 網路架構
+
 * 每個網路都有封包最大值
 
   Ethernet最大值是1518個bytes、IEEE802.11(WiFi)是2312個bytes。
