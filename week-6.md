@@ -33,3 +33,11 @@
 * Cumulative Acknowledgement
 
   sequence number to ACK(編號是多少就表示之前的封包都已收到，但編號所指的還沒。例：收到1、3、4、5，但2還沒收到，所以編號會是2。)
+
+* Negative ACK：如果收錯封包正常都是丟掉並等timeout，但若是回覆NAK，速度會更快。
+
+* Additional ACK：如果封包2還沒收到，卻先收到封包1、3，也就是中間有空隙時，便多回一個ACK來反映。
+
+* Selective ACK：收到什麼封包就回什麼ACK，例如收到1、3就回1、3，這樣便可以得知2沒收到。
+
+* 可用的sequence number一定要比允許同時傳送封包的量還大，否則號碼可能重複。
