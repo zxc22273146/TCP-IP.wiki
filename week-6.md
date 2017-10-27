@@ -41,3 +41,17 @@
 * Selective ACK：收到什麼封包就回什麼ACK，例如收到1、3就回1、3，這樣便可以得知2沒收到。
 
 * 可用的sequence number一定要比允許同時傳送封包的量還大，否則號碼可能重複。
+
+* If RWS=SWS，SWS<(MaxSeqNum+1)/2：避免封包重複接收問題
+
+  例：MaxSeqNum=8，SWS=(8+1)/2=4.5取4，假如接收端已收到0123，但其ACK都遺失了且timeout以致傳送端重送0123，但此時接收端之視窗已移動到4567，因此不會重複接收這4個封包。
+
+  承上，若接收端重複收到0123仍然會回ACK，只不過它會回4，表示4以前的都收過了。
+
+* Sliding Window Protocol的特色
+
+  Reliable Transmission
+
+  Preserve the order
+
+  Flow control
