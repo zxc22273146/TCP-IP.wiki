@@ -14,7 +14,7 @@
 
 * Sliding Window Protocol：一次送多個frame，並接收多個ACK。
 
-  Sending Window Size(SWS)：一個可以送的封包量
+* Sending Window Size(SWS)：一個可以送的封包量
 
   Last Acknowledgement Received(LAR)
 
@@ -22,7 +22,11 @@
 
   LFS-LAR<=SWS
 
-  Receiving Window Size(RWS)
+* 當接收到序號為LAR+1的訊框的肯定回覆，傳送端滑動視窗。
+
+  當傳送端滑動視窗時，最多可以移動SWS個序號。
+
+* Receiving Window Size(RWS)
 
   Largest Acceptable Frame(LAF)
 
@@ -30,7 +34,13 @@
 
   LAF-LFR<=RWS
 
+* 當收到序號為LFR+1的訊框，接收端滑動視窗。
+
+  當接收端滑動視窗時，最多可以移動RWS個序號。
+
 * Cumulative Acknowledgement
+
+  接收端會設定LFR=SeqNumToAck-1與LAF=LFR+RWS
 
   sequence number to ACK(編號是多少就表示之前的封包都已收到，但編號所指的還沒。例：收到1、3、4、5，但2還沒收到，所以編號會是2。)
 
@@ -48,10 +58,12 @@
 
   承上，若接收端重複收到0123仍然會回ACK，只不過它會回4，表示4以前的都收過了。
 
+* 視窗大小(SWS)通常依據傳送端與接收端之間的"頻寬x延遲"的值來決定
+
 * Sliding Window Protocol的特色
 
-  Reliable Transmission
+  Reliable Transmission(可靠的傳輸)
 
-  Preserve the order
+  Preserve the order(訊框順序可以保持)
 
-  Flow control
+  Flow control(接收端可以利用設定RWS的值來達到流量控制)
