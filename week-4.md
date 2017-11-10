@@ -4,9 +4,7 @@
 
 * DA：destination MAC address
 
-* Bridge
-
-  frame forwarding、filtering、address learning、resolving possible loops
+* Bridge：frame forwarding、filtering、address learning、resolving possible loops。
 
 * Why Bridged LANs(BLAN)？
 
