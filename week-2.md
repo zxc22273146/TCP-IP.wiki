@@ -16,11 +16,7 @@
 
 * Manchester encoding：在每一個位元的中間會有電位變化，也用來讓傳送端節點和接受端節點的clocks可以同步。
 
-* hub、repeater 第一層
-
-* switch、bridge 第二層
-
-* router 第三層
+* hub、repeater 第一層；switch、bridge 第二層；router 第三層。
 
 * switch的每一個port相當於一張網路卡
 
@@ -30,7 +26,7 @@
 
 * 網卡共48個位元，前24個位元是公司的prefix。
 
-* unicast：單播；multicast：群播；broadcast：廣播。
+* unicast 單播；multicast 群播；broadcast 廣播。
 
 * Preamble是一個101010...10(7bytes)的序列，為了讓傳送端及接收端之間可以達到同步。
 
@@ -52,7 +48,7 @@
 
   會在偵測到封包發生衝撞後發出32-bit的jamming sequence
 
-* 封包最短長度為64bytes，因為封包在2500公尺(Ethernet的最長距離)的纜線上來回跑的時間為51.2 microseconds，時間乘以網速10Mbps等於512bits的資料量，也就是64bytes。
+* 封包最短長度為64bytes，因為封包在2500公尺(Ethernet的最長距離)的纜線上來回跑的時間為51.2 microseconds(微秒)，時間乘以網速10Mbps等於512bits的資料量，也就是64bytes。
 
 * 長度小於64位元組的訊框會被當作被碰撞過的訊框，且被直接捨棄。
 
