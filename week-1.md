@@ -6,11 +6,7 @@
 
 * Statistical Mulplexing
 
-  FIFO
-
-  Round-Robin
-
-  Priorities
+  FIFO、Round-Robin、Priorities
 
   用來解決FDM與TDM的沒效率
 
