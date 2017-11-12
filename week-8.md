@@ -69,3 +69,11 @@
   增加是線性增加，每經過一個RTT便加一，1、2、3...。
 
   但TCP不等所有ACK都收到才加MSS，而是每收到一個ACK就加一部份(CW可以較早滑動)，increment=MSS*(MSS/CongestionWindow)。
+
+* Slow Start：每收到一個ACK就將CongWin加1個MSS
+
+* 當CongWin低於threshold時使用slow-start(slow-start phase)，當它高於threshold時，使用linearly(congestion-avoidance phase)。
+
+  當triple duplicate ACK發生時，threshold跟CongWin都降為一半，CongWin linearly增加。
+
+  當timeout發生時，threshold降到一半，CongWin降為1個MSS，CongWin先指數增加再線性。
